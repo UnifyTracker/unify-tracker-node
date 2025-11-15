@@ -1,0 +1,46 @@
+{
+  "name": "@unify-tracker/node",
+  "version": "0.1.0",
+  "description": "UnifyTracker Node.js SDK",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    "import": "./dist/index.mjs",
+    "require": "./dist/index.js",
+    "default": "./dist/index.mjs"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/UnifyTracker/unify-tracker-node.git"
+  },
+  "keywords": [
+    "UnifyTracker",
+    "analytics",
+    "sdk",
+    "node",
+    "javascript",
+    "typescript"
+  ],
+  "author": "UnifyTracker",
+  "license": "AGPL-3.0-only",
+  "bugs": {
+    "url": "https://github.com/UnifyTracker/unify-tracker-node/issues"
+  },
+  "homepage": "https://github.com/UnifyTracker/unify-tracker-node",
+  "devDependencies": {
+    "@types/node": "^22.14.1",
+    "tsup": "^8.5.0",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
